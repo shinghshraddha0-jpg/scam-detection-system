@@ -1,0 +1,21 @@
+
+mobile app UI -> Flutter
+web app UI -> React
+Backend -> Node.js with Express
+geospatial database -> PostgreSQL with the PostGIS extension
+storage -> AWS S3 or Firebase Storage
+
+
+WORKING ->
+A user opens the Trash Watch Mobile App (Flutter) and, with a quick press, captures a photo. The app uses the device's GPS API to instantly geo-tag the photo, adding a precise location.
+
+The user adds a description, sets a category, and uploads the report to the Node.js Backend. The backend validates and sends the data to the PostGIS Database for storage.
+
+General users open the Web (React) or Mobile App to explore the area on an interactive map. Reports appear as interactive icons.
+
+A crucial feature for performance is that as the user opens the map and zooms in, reports and icons are loaded based on the current zoom level and view. This keeps the experience fast. Once on a specific hotspot, the community can validate reports, marking them as solved.
+
+FLOWCHART :
+User opens the app -> camera + takes image -> uploads with info -> that info goes through node js into postGIS for storage
+
+postgresql://neondb_owner:npg_7E5UXcORGTQB@ep-steep-meadow-aoni99ar.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
